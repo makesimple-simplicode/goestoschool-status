@@ -12,7 +12,7 @@ sites:
     url: https://app.goestoschool.com/masuk
 
 status-website:
-  cname: status.goestoschool.com
+  baseUrl: /goestoschool-status
   name: Status Goes To School
   introTitle: "Status layanan Goes To School"
   introMessage: "Halaman ini diperiksa otomatis setiap 5 menit dan berjalan di luar Cloudflare, jadi tetap bisa dibuka saat layanan utama terganggu. Butuh bantuan? halo@goestoschool.com"
